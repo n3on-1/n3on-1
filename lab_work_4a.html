@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veritas University Orientation Portal</title>
+
+    <style>
+        body {
+            font-family: sans-serif
+        }
+
+        form {
+            width: 450px;
+        }
+
+        div {
+            margin-bottom: 12px;
+        }
+
+        label {
+            display: inline-block;
+            width: 200px;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="date"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 200px;
+        }
+
+        .buttons {
+            margin-left: 170px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            width: 100px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Veritas University Orientation Portal</h2>
+
+<form>
+ <fieldset>
+  <legend>Student Information</legend>
+
+<div>
+     <label>Full Name:</label>
+     <input type="text" name="fullname">
+</div>
+
+<div>
+    <label>Matriculation Number:</label>
+    <input type="text" name="Matric">
+</div>
+
+<div>
+    <label>Email:</label>
+    <input type="email" name="Email">
+</div>
+
+<div>
+    <label>Age:</label>
+    <input type="number" name="age" required>
+</div>
+
+<div>
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+</div>
+
+<div>
+    <label>Date of Birth:</label>
+    <input type="date" name="dob">
+</div>
+
+<div>
+    <label>Faculty:</label>
+    <select name="Faculty">
+      <option value="">Select Faculty</option>
+      <option>Natural and Applied Science</option>
+      <option>Humanities</option>
+      <option>Health Science</option>
+    </select>
+</div>
+
+<div>
+    <label>Documents:</label>
+    <input type="checkbox"> Admission Letter
+    <input type="checkbox"> Payment Receipt
+</div>
+
+<div>
+    <label>Passport:</label>
+    <input type="file">
+</div>
+
+<div>
+    <label>Comments:</label>
+    <textarea rows="5" cols="40"></textarea>
+</div>
+
+<div class="buttons">
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+</div>
+
+ </fieldset>
+</form>
+
+</body>
+</html>
